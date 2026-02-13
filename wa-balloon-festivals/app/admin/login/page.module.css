@@ -1,0 +1,98 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--color-sky) 0%, #003666 100%);
+  padding: var(--space-md);
+}
+
+.loginBox {
+  background: white;
+  padding: var(--space-2xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  width: 100%;
+  max-width: 400px;
+}
+
+.loginBox h1 {
+  text-align: center;
+  margin-bottom: var(--space-xs);
+  font-size: 1.75rem;
+}
+
+.subtitle {
+  text-align: center;
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-xl);
+  font-size: 0.9rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.error {
+  background: #FEE2E2;
+  color: #991B1B;
+  padding: var(--space-md);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.field label {
+  font-weight: 600;
+  color: var(--color-text);
+  font-size: 0.9rem;
+}
+
+.field input {
+  padding: var(--space-sm) var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  font-family: var(--font-body);
+  transition: all 0.2s ease;
+}
+
+.field input:focus {
+  outline: none;
+  border-color: var(--color-dawn);
+  box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+}
+
+.field input:disabled {
+  background: var(--color-bg-subtle);
+  cursor: not-allowed;
+}
+
+.submitButton {
+  background: var(--color-dawn);
+  color: white;
+  padding: var(--space-md);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.submitButton:hover:not(:disabled) {
+  background: var(--color-sunrise);
+  transform: translateY(-1px);
+}
+
+.submitButton:disabled {
+  background: var(--color-border);
+  cursor: not-allowed;
+}
